@@ -56,7 +56,12 @@ FROM gitcredentials;]]></console>
     <filters />
   </component>
   <component name="DBNavigator.Project.Settings">
-    <states />
+    <states>
+      <state category="SECRET_STORAGE_MIGRATION">
+        <cleaned value="true" />
+        <migrated value="true" />
+      </state>
+    </states>
     <connections>
       <connection source-id="" id="fa6bcfe9-3a01-4586-87b0-d2848f30af86" active="true" signed="true">
         <database>
